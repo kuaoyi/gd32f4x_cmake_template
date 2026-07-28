@@ -1,0 +1,26 @@
+{
+    "clangd.arguments": [
+        "--header-insertion=never"
+    ],
+    "files.autoGuessEncoding": true,
+    "C_Cpp.default.configurationProvider": "cl.eide",
+    "C_Cpp.errorSquiggles": "disabled",
+    "files.associations": {
+        ".eideignore": "ignore",
+        "*.a51": "a51",
+        "*.h": "c",
+        "*.c": "c",
+        "*.hxx": "cpp",
+        "*.hpp": "cpp",
+        "*.c++": "cpp",
+        "*.cpp": "cpp",
+        "*.cxx": "cpp",
+        "*.cc": "cpp"
+    },
+    "cmake.configureOnOpen": false,
+    "cmake.buildDirectory": "${workspaceFolder}/build/cmake",
+    "cmake.configureArgs": [
+        "-DCMAKE_TOOLCHAIN_FILE=${workspaceFolder}/cmake/toolchain.cmake"
+    ],
+    "cmake.parallelJobs": 0
+}

@@ -1,0 +1,77 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "EIDE: build",
+            "type": "shell",
+            "command": "${command:eide.project.build}",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "EIDE: rebuild",
+            "type": "shell",
+            "command": "${command:eide.project.rebuild}",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "EIDE: clean",
+            "type": "shell",
+            "command": "${command:eide.project.clean}",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "EIDE: build and flash",
+            "type": "shell",
+            "command": "${command:eide.project.buildAndFlash}",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "CMake: configure (Debug)",
+            "type": "shell",
+            "command": "cmake -B ${workspaceFolder}/build/cmake -S ${workspaceFolder} -DCMAKE_BUILD_TYPE=Debug -DCMAKE_TOOLCHAIN_FILE=${workspaceFolder}/cmake/toolchain.cmake",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "CMake: configure (Release)",
+            "type": "shell",
+            "command": "cmake -B ${workspaceFolder}/build/cmake -S ${workspaceFolder} -DCMAKE_BUILD_TYPE=Release -DCMAKE_TOOLCHAIN_FILE=${workspaceFolder}/cmake/toolchain.cmake",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "CMake: build",
+            "type": "shell",
+            "command": "cmake --build ${workspaceFolder}/build/cmake",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "CMake: clean",
+            "type": "shell",
+            "command": "cmake --build ${workspaceFolder}/build/cmake --target clean",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "CMake: flash",
+            "type": "shell",
+            "command": "cmake --build ${workspaceFolder}/build/cmake --target flash",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "CMake: configure & build (Debug)",
+            "dependsOn": [
+                "CMake: configure (Debug)",
+                "CMake: build"
+            ],
+            "group": "build",
+            "problemMatcher": []
+        }
+    ]
+}
